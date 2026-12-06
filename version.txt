@@ -1,3 +1,3 @@
 version=0.19.0
 url=https://github.com/shroom1x/repoimprovementsmod/releases/download/0.19.0/REPO_Improvements_v0.19.0.dll
-sha256=ccd913b04547a5b3dcb474d0f6c037b6eea43d35f258fc08d11d57c1146e20a7
+sha256=c6ce3b586460795af0e31f9d0beddbdfead8b86c4067dbc41a24bd64b70ea442
